@@ -2,7 +2,7 @@
 
 Grilla de placas enemigas para World of Warcraft 3.3.5a.
 
-Sirve para pegarle a varios bichos sin cambiar de objetivo. Te muestra una
+Sirve para pegarle a varios adds sin cambiar de objetivo. Te muestra una
 grilla con todos los enemigos que tienen placa visible, con su vida y tus DoTs,
 y podes castear sobre cualquiera pasando el mouse por encima.
 
