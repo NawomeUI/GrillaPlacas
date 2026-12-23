@@ -1,0 +1,67 @@
+GrillaPlacas - instalacion en 5 minutos
+=======================================
+
+IMPORTANTE: usar el addon y el parche corre por cuenta de cada uno.
+No tienen garantia y no me hago responsable por lo que pase con tu
+compu, tu juego o tu cuenta. El parche no es mio. El detalle esta en
+README.md, seccion 9. Si no estas de acuerdo, no los instales.
+
+
+Para bajar el addon:
+
+  https://github.com/NawomeUI/GrillaPlacas/releases/latest
+
+
+PASO 1 - EL PARCHE AWESOMEWOTLK  (obligatorio, el addon no anda sin esto)
+
+  No esta en este repositorio. Se baja del repositorio de su autor:
+
+    https://github.com/noname08662/awesome_wotlk/releases/tag/v39
+
+  El archivo es AwesomeWotLK_v39.zip. Los que dicen "Source code"
+  no sirven. La 39 es la version probada con el addon.
+
+  OJO: hay otro repositorio que se llama igual, el de FrostAtom.
+  Con esa version el addon no funciona, las celdas aparecen pero
+  al clickearlas el hechizo no sale.
+
+  a) Cerra el World of Warcraft.
+  b) Guarda una copia de tu Wow.exe.
+  c) Copia a la carpeta donde esta tu Wow.exe:
+       AwesomeWotlkLib.dll
+       skia.dll
+       AwesomeWotlkPatch.exe
+  d) Copia Interface\AddOns\AwesomeCVar a tu Interface\AddOns
+  e) ARRASTRA tu Wow.exe ENCIMA de AwesomeWotlkPatch.exe
+
+  El paso (e) no es opcional. Ademas de enganchar el parche, le sube
+  el limite de memoria al Wow.exe de 2 a 4 GB. Sin eso el juego se
+  cierra solo con un error de memoria.
+
+  Si igual se cierra con ese error, esta el 4GB Patch de NTCore, que
+  hace solamente eso:  https://ntcore.com/4gb-patch/
+
+  Muchos antivirus lo marcan. Antes de instalarlo lee PARCHE.md,
+  ahi dice cuantos son y por que.
+
+
+PASO 2 - EL ADDON
+
+  Copia la carpeta GrillaPlacas dentro de tu Interface\AddOns
+
+
+PASO 3 - EN EL JUEGO
+
+  1. Activa las placas enemigas con la tecla V
+  2. Escribi:  /grilla test
+     Tiene que decir  UnitTokenFromGUID: si
+  3. Escribi:  /grilla
+     Pestana Grilla   -> elegi un preset
+     Pestana Clicks   -> que hace cada click sobre una celda
+
+  Para dotear sin cambiar de objetivo, armate macros de mouseover:
+     #showtooltip
+     /cast [@mouseover,harm,nodead][] Corruption
+
+La guia completa esta en README.md, y se ve directamente en la
+portada del repositorio.

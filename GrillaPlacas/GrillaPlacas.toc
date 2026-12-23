@@ -1,0 +1,13 @@
+## Interface: 30300
+## Title: GrillaPlacas
+## Notes: Grilla de placas enemigas con celdas clickeables para dotear sin cambiar de objetivo. Requiere cliente con AwesomeWotlkLib.dll. Sin garantia, usarlo corre por cuenta de cada uno.
+## Author: NawomeUI
+## Version: 1.25
+## SavedVariables: GrillaPlacasDB
+## SavedVariablesPerCharacter: GrillaPlacasPJ
+
+Nucleo.lua
+Binds.lua
+Diag.lua
+Config.lua
+Panel.lua
